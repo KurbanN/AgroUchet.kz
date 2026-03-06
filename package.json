@@ -1,0 +1,89 @@
+{
+  "name": "agrouchet",
+  "version": "1.0.0",
+  "description": "Современная система учета для сельского хозяйства от InfinityDev",
+  "private": true,
+  "author": "InfinityDev",
+  "keywords": [
+    "agriculture",
+    "farming",
+    "accounting",
+    "management",
+    "infinitydev"
+  ],
+  "homepage": "https://infinitydev.kz",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.896.0",
+    "@aws-sdk/client-s3": "^3.896.0",
+    "@aws-sdk/lib-dynamodb": "^3.896.0",
+    "@turf/turf": "^7.2.0",
+    "@types/node": "^20.0.0",
+    "@types/papaparse": "^5.3.16",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "amazon-cognito-identity-js": "^6.3.15",
+    "aws-amplify": "^6.15.6",
+    "aws-sdk": "^2.1692.0",
+    "chart.js": "^4.5.0",
+    "chartjs-adapter-date-fns": "^3.0.0",
+    "clsx": "^1.2.1",
+    "date-fns": "^2.29.0",
+    "echarts": "^5.6.0",
+    "echarts-for-react": "^3.0.2",
+    "file-saver": "^2.0.5",
+    "framer-motion": "^12.23.22",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^3.0.3",
+    "jspdf-autotable": "^5.0.2",
+    "jspdf-font": "^1.0.7",
+    "jspdf-fonts": "^0.0.2",
+    "jspdf-html2canvas": "^1.5.2",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.263.1",
+    "maplibre-gl": "^5.9.0",
+    "papaparse": "^5.5.3",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-leaflet": "^4.2.1",
+    "react-router-dom": "^6.8.0",
+    "react-scripts": "5.0.1",
+    "recharts": "^2.15.4",
+    "tailwind-merge": "^1.10.0",
+    "typescript": "^4.9.0",
+    "web-vitals": "^3.1.0",
+    "xlsx": "^0.18.5"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@types/file-saver": "^2.0.7",
+    "@types/leaflet": "^1.9.20",
+    "autoprefixer": "^10.4.14",
+    "http-proxy-middleware": "^3.0.0",
+    "postcss": "^8.4.21",
+    "tailwindcss": "^3.3.0"
+  }
+}
+
